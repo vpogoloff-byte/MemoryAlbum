@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             panel1 = new Panel();
             label1 = new Label();
             startButton = new Button();
@@ -46,6 +45,8 @@
             button2 = new Button();
             button1 = new Button();
             panelContent = new Panel();
+            button13 = new Button();
+            btnNext = new Button();
             btnBack = new Button();
             pictureBox1 = new PictureBox();
             panel1.SuspendLayout();
@@ -244,6 +245,8 @@
             // panelContent
             // 
             panelContent.BackColor = Color.FromArgb(210, 188, 224);
+            panelContent.Controls.Add(button13);
+            panelContent.Controls.Add(btnNext);
             panelContent.Controls.Add(btnBack);
             panelContent.Controls.Add(pictureBox1);
             panelContent.Dock = DockStyle.Fill;
@@ -252,6 +255,28 @@
             panelContent.Size = new Size(859, 719);
             panelContent.TabIndex = 12;
             panelContent.Visible = false;
+            // 
+            // button13
+            // 
+            button13.Font = new Font("Segoe UI", 36F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            button13.Location = new Point(61, 250);
+            button13.Name = "button13";
+            button13.Size = new Size(52, 90);
+            button13.TabIndex = 4;
+            button13.Text = "←";
+            button13.UseVisualStyleBackColor = true;
+            button13.Click += button13_Click;
+            // 
+            // btnNext
+            // 
+            btnNext.Font = new Font("Segoe UI", 36F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            btnNext.Location = new Point(730, 250);
+            btnNext.Name = "btnNext";
+            btnNext.Size = new Size(45, 90);
+            btnNext.TabIndex = 3;
+            btnNext.Text = "→ ";
+            btnNext.UseVisualStyleBackColor = true;
+            btnNext.Click += btnNext_Click;
             // 
             // btnBack
             // 
@@ -265,10 +290,9 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(36, 54);
+            pictureBox1.Location = new Point(119, 83);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(503, 360);
+            pictureBox1.Size = new Size(605, 413);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
@@ -311,5 +335,7 @@
         private Panel panelContent;
         private Button btnBack;
         private PictureBox pictureBox1;
+        private Button button13;
+        private Button btnNext;
     }
 }
